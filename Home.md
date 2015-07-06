@@ -1,73 +1,50 @@
 什么是 HTML？
 
 HTML 是用来描述网页的一种语言。
-•HTML 指的是超文本标记语言 (Hyper Text Markup Language)
-•HTML 不是一种编程语言，而是一种标记语言 (markup language)
-•标记语言是一套标记标签 (markup tag)
-•HTML 使用标记标签来描述网页
-
-
-
-
+* HTML 指的是超文本标记语言 (Hyper Text Markup Language)
+* HTML 不是一种编程语言，而是一种标记语言 (markup language)
+* 标记语言是一套标记标签 (markup tag)
+* HTML 使用标记标签来描述网页
 
 HTML 标签
 
 HTML 标记标签通常被称为 HTML 标签 (HTML tag)。
-•HTML 标签是由尖括号包围的关键词，比如 <html>
-•HTML 标签通常是成对出现的，比如 <b> 和 </b>
-•标签对中的第一个标签是开始标签，第二个标签是结束标签
-•开始和结束标签也被称为开放标签和闭合标签
+* HTML 标签是由尖括号包围的关键词，比如 <html>
+* HTML 标签通常是成对出现的，比如 <b> 和 </b>
+* 标签对中的第一个标签是开始标签，第二个标签是结束标签
+* 开始和结束标签也被称为开放标签和闭合标签
 
 
 例子解释
-•<html> 与 </html> 之间的文本描述网页
-•<body> 与 </body> 之间的文本是可见的页面内容
-•<h1> 与 </h1> 之间的文本被显示为标题
-•<p> 与 </p> 之间的文本被显示为段落
-
-
-
-
+* <html> 与 </html> 之间的文本描述网页
+* <body> 与 </body> 之间的文本是可见的页面内容
+* <h1> 与 </h1> 之间的文本被显示为标题
+* <p> 与 </p> 之间的文本被显示为段落
 
 常用的 HTML 标签:
-
-
-
 
 1.HTML 标题
 
 HTML 标题（Heading）是通过 <h1> - <h6> 等标签进行定义的。
 
 实例
-<h1>This is a heading</h1>
-<h2>This is a heading</h2>
-<h3>This is a heading</h3>
-
-
-
-
+`<h1>This is a heading</h1>`
+`<h2>This is a heading</h2>`
+`<h3>This is a heading</h3>`
 
 注释：浏览器会自动地在标题的前后添加空行。
-
 注释：默认情况下，HTML 会自动地在块级元素前后添加一个额外的空行，比如段落、标题元素前后。
-
-
-
 
 应该将 h1 用作主标题（最重要的），其后是 h2（次重要的），再其次是 h3，以此类推。
 
 
 HTML 水平线
-
 <hr /> 标签在 HTML 页面中创建水平线。hr 元素可用于分隔内容。
-
-
 
 HTML 注释
 可以将注释插入 HTML 代码中，这样可以提高其可读性，使代码更易被人理解。浏览器会忽略注释，也不会显示它们。
 
 注释是这样写的：
-
 实例
 <!-- This is a comment -->
 
